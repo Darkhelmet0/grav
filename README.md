@@ -1,2 +1,0 @@
-# grav
-grav cms testing
