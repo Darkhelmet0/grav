@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#2bb3e8">
+<title>Gadget Grove — Build it. Race it!</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>⚙️</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="stage">
+    <div id="screen"></div>
+    <div id="hud">
+      <button id="btn-home" class="hud-btn" aria-label="Home">🏠</button>
+      <button id="btn-sound" class="hud-btn" aria-label="Sound on or off">🔊</button>
+    </div>
+    <div id="overlay" class="hidden"></div>
+    <canvas id="fx"></canvas>
+  </div>
+  <div id="rotate-hint">
+    <div class="rotate-icon">🔄</div>
+    <div>Turn your device sideways!</div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
